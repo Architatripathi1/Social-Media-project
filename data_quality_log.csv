@@ -1,0 +1,9 @@
+,count
+raw rows,251277
+after category filter,130216
+after dedup (1 row per video),42574
+zero-view rows removed,3
+ratings-disabled rows removed,213
+"comments-disabled rows (kept, flagged)",206
+viral outliers flagged,424
+final rows,42358
